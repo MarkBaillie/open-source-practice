@@ -1669,6 +1669,7 @@ A GitHub conflict is when people make changes to the same area or line in a file
   - [Marios Georgiou](https://github.com/MariosGeorgiou)
   - [Marisa Brantley](https://github.com/marisabrantley)
   - [Marius Gravningsmyhr](https://github.com/mariusgrHiof)
+  - [Mark Baillie](https://github.com/MarkBaillie)
   - [Mark Murray](https://github.com/mark-d-murray)
   - [Marko Maruna](https://github.com/marki2121)
   - [Markus Eicher](https://github.com/MarkusEicher)
